@@ -50,4 +50,10 @@ git status
 ## git log one line
 - used to show one line log history
 ```bash
-git log --oneline 
+git log --oneline
+```
+## git diff
+- changes you made but not added yet 
+```bash
+git diff
+```
