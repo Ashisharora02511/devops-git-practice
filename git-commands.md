@@ -47,4 +47,7 @@ git status
 ```bash
  git log
 ```
-
+## git log one line
+- used to show one line log history
+```bash
+git log --oneline 
