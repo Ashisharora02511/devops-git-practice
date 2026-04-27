@@ -1,3 +1,6 @@
 its day 24 and i am working on github
 i am working on merage requesat
 this a normal merge through main branch
+fast forward merge we understand simple chnage in one branch
+now we are working on 3 way merge
+this is another line we commit
