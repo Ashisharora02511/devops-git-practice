@@ -7,4 +7,8 @@ this is another line we commiit
 
 Added new line to git main to check git rebase command
 Hello we are doing practice on git rebase
+<<<<<<< HEAD
 
+=======
+Rebase used to clean our history and not make new merge log
+>>>>>>> 82b27cd (Added: rebase features of git)
