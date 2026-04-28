@@ -4,3 +4,4 @@ this a normal merge through main branch
 fast forward merge we understand simple chnage in one branch
 now we are working on 3 way merge
 this is another line we commit
+Added new line to git main to check git rebase command
