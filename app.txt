@@ -8,3 +8,5 @@ added line 2 for feature profile
 
 added features-setting line 1 into branch
 Added line 2 from features-settings
+added line 3 from no commit
+added line from main for git stash
