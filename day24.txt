@@ -3,6 +3,16 @@ i am working on merage requesat
 this a normal merge through main branch
 fast forward merge we understand simple chnage in one branch
 now we are working on 3 way merge
-this is another line we commit
+this is another line we commiit
+
 Added new line to git main to check git rebase command
+<<<<<<< HEAD
 Added to main lien 4
+=======
+Hello we are doing practice on git rebase
+<<<<<<< HEAD
+
+=======
+Rebase used to clean our history and not make new merge log
+>>>>>>> 82b27cd (Added: rebase features of git)
+>>>>>>> feature-profile
