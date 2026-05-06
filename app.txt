@@ -10,3 +10,4 @@ added features-setting line 1 into branch
 Added line 2 from features-settings
 added line 3 from no commit
 added line from main for git stash
+Added chnages to see the working of git stash
