@@ -1,4 +1,5 @@
 
+
 this is the line 1 from feature-dashboard
 Line 2 added from main
 Added line 3 from main branch
@@ -12,3 +13,5 @@ added line 3 from no commit
 added line from main for git stash
 Added chnages to see the working of git stash
 added: feature-hotfix and check the cherry-point
+added profile features
+added line 2 for feature profile

@@ -7,12 +7,18 @@ this is another line we commiit
 
 Added new line to git main to check git rebase command
 <<<<<<< HEAD
+<<<<<<< HEAD
 Added to main lien 4
 =======
+=======
+>>>>>>> feature-profile
 Hello we are doing practice on git rebase
 <<<<<<< HEAD
 
 =======
 Rebase used to clean our history and not make new merge log
 >>>>>>> 82b27cd (Added: rebase features of git)
+<<<<<<< HEAD
+>>>>>>> feature-profile
+=======
 >>>>>>> feature-profile
