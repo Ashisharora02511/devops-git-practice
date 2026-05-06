@@ -2,3 +2,4 @@ added profile features
 added line 2 for feature profile
 Profile UI Added
 profile validation added
+profile bug fixed
