@@ -18,3 +18,5 @@ added line 2 for feature profile
 Profile UI Added
 profile validation added
 profile bug fixed
+fixed:error fixed relate to ui
+fixed: profile validation error
